@@ -1,0 +1,98 @@
+n,esemplare,lunghezza_mm,fonte,riferimento,area,adulto_ge55mm,note
+1,"Golfo di Marsiglia, Mus. Parigi",35.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+2,"Golfo di Marsiglia, Mus. Parigi",75.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+3,"Tolone, Deshayes",65.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,possibile doppione tra autori
+4,"Nizza, coll. Coen",75.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+5,"Nizza, coll. Coen",78.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+6,"Nizza, Mus. Berlino",83.8,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+7,"Nizza, Mus. Bruxelles",74.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+8,"Nizza, Mus. Bruxelles",79.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+9,"Nizza, Mus. Bruxelles",82.3,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+10,"Nizza, Mus. Monaco",65.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+11,"Nizza, Mus. Monaco",71.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+12,"Nizza, Marryat",72.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+13,"Nizza, Deshayes",50.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,possibile doppione tra autori
+14,"Nizza, Philippi",60.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,possibile doppione tra autori
+15,"Nizza, Vayssière 1912",74.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+16,"Villefranche, coll. Tomlin",71.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+17,"Villefranche, coll. Tomlin",70.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+18,"Villefranche, Mus. Bruxelles",80.2,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+19,"Villefranche, Mus. Bruxelles",83.9,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+20,"Villefranche, Mus. Bruxelles",85.5,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+21,"Villefranche, Mus. Bruxelles",89.8,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+22,Cap St-Hospice,90.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+23,Beaulieu,69.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+24,Beaulieu,76.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+25,Beaulieu,80.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+26,Beaulieu,92.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+27,Monaco,59.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+28,Monaco,77.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+29,Monaco,78.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+30,Cap Martin,65.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+31,Cap Martin,67.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+32,Cap Martin,77.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+33,Cap Martin,80.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+34,"Coste SE Francia, Vayssière",68.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+35,"Coste SE Francia, Vayssière",78.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+36,"Provenza, coll. Coen",67.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+37,"Provenza, coll. Coen",74.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+38,"Provenza, coll. Coen",78.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+39,"Alpi Marittime, Risso",60.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+40,"Procida, coll. Coen (juv.)",45.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+41,"Procida, coll. Coen (juv.)",53.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+42,"Capri, Bellini",80.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+43,"Capri, Cerio",89.8,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+44,"Capri, SZN (juv.)",39.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+45,"Messina, Maravigna",70.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+46,"Malaga, Hidalgo",80.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+47,"Mers el-Kébir, Tomlin",36.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+48,"Orano, Coen",38.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+49,"Orano, Tomlin",38.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+50,"Orano, Mus. Bruxelles",60.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+51,"Orano, Mus. Bruxelles",65.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+52,"Orano, Mus. Bruxelles",71.6,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+53,"Orano, Mus. Bruxelles",79.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+54,"Orano, Mus. Bruxelles",28.3,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+55,"Orano, Mus. Bruxelles",28.4,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+56,"Orano, Mus. Bruxelles",32.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+57,"Orano, Mus. Bruxelles",36.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+58,"Orano, Castiglione",21.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,
+59,"Orano, Grenoble",65.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+60,"Orano, Pallary (13 es., 3 misure date)",90.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,solo 3 delle 13 misure sono indicate
+61,"Orano, Pallary (13 es., 3 misure date)",36.5,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,no,solo 3 delle 13 misure sono indicate
+62,"Orano, Pallary (13 es., 3 misure date)",64.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,solo 3 delle 13 misure sono indicate
+63,"Coste algerine, Porcupine",61.8,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+64,"Coste algerine, Copenaghen",70.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+65,"Ignota, BM Stokes",60.6,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,ignota,sì,
+66,"Ignota, Bruxelles Marie",65.4,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,ignota,sì,
+67,"Ignota, Parigi Jousseaume",70.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,ignota,sì,
+68,"Ignota, Parigi Jousseaume",80.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,ignota,sì,
+69,Lesina,62.5,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,
+70,Spalato,77.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,
+71,Rovigno,86.7,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+72,Rovigno,92.9,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+73,Rovigno,90.8,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+74,Rovigno,83.2,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+75,Rovigno,89.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+76,Rovigno,97.1,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+77,Rovigno,80.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+78,Rovigno,81.9,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+79,Rovigno,92.7,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+80,Rovigno,80.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+81,Rovigno,64.4,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+82,Rovigno,76.1,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
+83,"La Luz, Canarie",59.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
+84,"Chioggia, Mel 1971",98.0,altre fonti,Mel P. (1971) Conchiglie 7(3-4): 45-54,Adriatico,sì,
+85,"Banjole, Zavodnik 1967",92.0,altre fonti,Zavodnik D. (1967) Zool. Anz. 178(5/6): 389-391,Adriatico,sì,
+86,"Chioggia, Fedosov et al. 2018",96.2,altre fonti,"Fedosov A. et al. (2018) Zool. J. Linn. Soc. 183: 253-337, fig. 14E",Adriatico,sì,
+87,"Montenegro, Petović & Đorđević 2025",78.3,altre fonti,"Petović S. & Đorđević N. (2025) Acta Zool. Bulg. 77(3): 297-302, tab. 2",Adriatico,sì,
+88,"Montenegro, Petović & Đorđević 2025",69.9,altre fonti,"Petović S. & Đorđević N. (2025) Acta Zool. Bulg. 77(3): 297-302, tab. 2",Adriatico,sì,
+89,"Montenegro, Petović & Đorđević 2025",87.2,altre fonti,"Petović S. & Đorđević N. (2025) Acta Zool. Bulg. 77(3): 297-302, tab. 2",Adriatico,sì,
+90,"Montenegro, Petović & Đorđević 2025",81.0,altre fonti,"Petović S. & Đorđević N. (2025) Acta Zool. Bulg. 77(3): 297-302, tab. 2",Adriatico,sì,
+91,"Montenegro, Petović & Đorđević 2025",71.2,altre fonti,"Petović S. & Đorđević N. (2025) Acta Zool. Bulg. 77(3): 297-302, tab. 2",Adriatico,sì,
+92,"NMW, Cernohorsky 1976",70.7,altre fonti,"Cernohorsky W.O. (1976) Indo-Pacific Mollusca 3(17), tav. 255",ignota,sì,
+93,"Malaga, DMNS:Inv:33043 (GBIF)",63.0,GBIF,"GBIF.org, download 0011359-261214114630708 (DMNS, Denver)",resto dell'areale,sì,
+94,"Malaga, DMNS:Inv:33187 (GBIF)",45.9,GBIF,"GBIF.org, download 0011359-261214114630708 (DMNS, Denver)",resto dell'areale,no,
+95,"Fuengirola (Malaga), DMNS:Inv:22999 (GBIF, da etichetta del venditore)",80.0,GBIF,"GBIF.org, download 0011359-261214114630708 (DMNS, Denver)",resto dell'areale,sì,misura dall'etichetta del venditore
+96,"Croazia, coll. del venditore (Shellauction, kolacek)",81.8,Shellauction,"shellauction.net, consultato il 21.12.2026",Adriatico,sì,misura dichiarata dal venditore
+97,"Portogallo (Shellauction, bmshells)",63.8,Shellauction,"shellauction.net, consultato il 21.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
