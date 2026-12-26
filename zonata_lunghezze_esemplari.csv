@@ -83,7 +83,7 @@ n,esemplare,lunghezza_mm,fonte,riferimento,area,adulto_ge55mm,note
 82,Rovigno,76.1,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,Adriatico,sì,"serie Vatova 1934-40; include gli esemplari 99 (97,1), 99b (92,7?), 99c (89,0) della Collezione Vedovato, contati una sola volta"
 83,"La Luz, Canarie",59.0,Vatova 1943,Vatova A. (1943) Thalassia 5(8): 5-11,resto dell'areale,sì,
 84,"Chioggia, Mel 1971",98.0,altre fonti,Mel P. (1971) Conchiglie 7(3-4): 45-54,Adriatico,sì,
-85,"Banjole, Zavodnik 1967",92.0,altre fonti,Zavodnik D. (1967) Zool. Anz. 178(5/6): 389-391,Adriatico,sì,
+85,"Bagnole, Zavodnik 1967",92.0,altre fonti,Zavodnik D. (1967) Zool. Anz. 178(5/6): 389-391,Adriatico,sì,
 86,"Chioggia, Fedosov et al. 2018",96.2,altre fonti,"Fedosov A. et al. (2018) Zool. J. Linn. Soc. 183: 253-337, fig. 14E",Adriatico,sì,
 87,"Montenegro, Petović & Đorđević 2025",78.3,altre fonti,"Petović S. & Đorđević N. (2025) Acta Zool. Bulg. 77(3): 297-302, tab. 2",Adriatico,sì,
 88,"Montenegro, Petović & Đorđević 2025",69.9,altre fonti,"Petović S. & Đorđević N. (2025) Acta Zool. Bulg. 77(3): 297-302, tab. 2",Adriatico,sì,
@@ -116,7 +116,7 @@ n,esemplare,lunghezza_mm,fonte,riferimento,area,adulto_ge55mm,note
 115,"località sconosciuta (Shellauction, costiz)",36.8,Shellauction,"shellauction.net, consultato il 24.12.2026",ignota,no,misura dichiarata dal venditore
 116,"al largo di Fano (PU), pescherecci fanesi, 1970 (La Valle del Metauro)",82.0,altre fonti,"La Valle del Metauro, scheda Mitra zonata (lavalledelmetauro.it/contenuti/scheda/12717.html), consultata il 24.12.2026",Adriatico,sì,«82 mm senza parti molli»
 117,"fuori Isola Grossa (Croazia), 70 m, foto L. Poggiani (La Valle del Metauro)",84.0,altre fonti,"La Valle del Metauro, scheda Mitra zonata (lavalledelmetauro.it/contenuti/scheda/12717.html), consultata il 24.12.2026",Adriatico,sì,misura da didascalia della foto
-118,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 72577)",94.52,altre fonti,"Allspira, catalogo in rete, consultato il 24.12.2026",resto dell'areale,sì,"misura dichiarata dal venditore; presentato come «World record size»; lo SKU 60756 (94,32 mm, stessa località) è considerato la stessa conchiglia e non è contato"
+118,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 72577)",94.52,altre fonti,"Allspira, catalogo in rete, consultato il 24.12.2026",resto dell'areale,sì,misura dichiarata dal venditore; presentato come «World record size»; distinto dallo SKU 60756 (n. 161) dal confronto delle foto
 119,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 72581)",83.43,altre fonti,"Allspira, catalogo in rete, consultato il 24.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
 120,"Radazul, Tenerife (Canarie), 20-25 m, 09/2026 (Allspira, SKU 300477)",39.34,altre fonti,"Allspira, catalogo in rete, consultato il 24.12.2026",resto dell'areale,no,misura dichiarata dal venditore
 121,Fano (Natura Mediterraneo),85.0,altre fonti,"Natura Mediterraneo, forum, https://www.naturamediterraneo.com/forum/topic.asp?TOPIC_ID=6163 (post del 26.11.2008), consultato il 24.12.2026",Adriatico,sì,"85 × 19 × 18,4 mm; da distinguere dall'esemplare di Fano della Valle del Metauro (82 mm)"
@@ -132,3 +132,32 @@ n,esemplare,lunghezza_mm,fonte,riferimento,area,adulto_ge55mm,note
 131,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 72583)",80.62,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
 132,"Nador, Marocco mediterraneo, 50-80 m, 03/2018 (Allspira, SKU 54856)",52.12,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,no,misura dichiarata dal venditore
 133,"Málaga, 80 m, vecchia collezione (Allspira, SKU 16107)",50.7,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,no,misura dichiarata dal venditore
+134,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 72585)",96.69,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,"misura dichiarata dal venditore; presentato come «WRS», record mondiale"
+135,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 72579)",87.57,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+136,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 83600)",87.2,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+137,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 60764)",79.25,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+138,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 72589)",78.76,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+139,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 60758)",78.63,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+140,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 60766)",78.14,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+141,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 60770)",77.09,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+142,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 60772)",75.84,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+143,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 72591)",75.37,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+144,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 60768)",75.08,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+145,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 60760)",67.38,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+146,"Málaga, 30-60 m, vecchia collezione (Allspira, SKU 212188)",79.75,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+147,"Málaga, 30-60 m, vecchia collezione (Allspira, SKU 101895)",70.93,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+148,"Málaga, 30-60 m, vecchia collezione (Allspira, SKU 101897)",69.65,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+149,"Málaga, 30-60 m, vecchia collezione (Allspira, SKU 101893)",67.38,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+150,"Málaga, 30-60 m, vecchia collezione (Allspira, SKU 101891)",65.41,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+151,"Málaga, 30-60 m, vecchia collezione (Allspira, SKU 166274)",64.45,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+152,"Málaga, 30-60 m, vecchia collezione (Allspira, SKU 166276)",60.97,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+153,"Stretto di Sicilia, 80-100 m, 08/2018 (Allspira, SKU 189568)",83.3,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+154,"Civitanova Marche (Macerata), 40-60 m, anni '90 (Allspira, SKU 174948)",81.02,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",Adriatico,sì,misura dichiarata dal venditore
+155,"Nerja (Málaga), 25-40 m, 1999 (Allspira, SKU 155671)",66.75,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+156,"Andratx (Maiorca), 35-50 m, 1991 (Allspira, SKU 123544)",59.81,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+157,"Nador, Marocco mediterraneo, 50-80 m, 03/2018 (Allspira, SKU 54852)",60.8,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+158,"Nador, Marocco mediterraneo, 50-80 m, 03/2018 (Allspira, SKU 54854)",57.33,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
+159,"Marocco, 50 m (Allspira, foto C. Dorado)",73.1,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore; SKU non indicato nella scheda
+160,"Marocco, 50 m (Allspira, foto C. Dorado)",70.07,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore; SKU non indicato nella scheda
+161,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 60756)",94.32,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore; presentato come «World record size»; distinto dallo SKU 72577 (n. 118) dal confronto delle foto
+162,"El Garraf (Barcellona), 40 m, coll. anni '80 (Allspira, SKU 60762)",72.71,altre fonti,"Allspira, catalogo in rete, consultato il 26.12.2026",resto dell'areale,sì,misura dichiarata dal venditore
